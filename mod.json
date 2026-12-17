@@ -1,0 +1,35 @@
+{
+    "geode": "v4.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "user.speed_arrows_mod",
+    "name": "Speed Arrows (2x Slow / 5x Fast)",
+    "developer": "Creator",
+    "description": "Раздел «Скорость» для GD 2.2.09 / 2.2.091: две оранжевые стрелки влево (замедление в 2 раза — 0.5x) и пять фиолетовых стрелок вправо (ускорение в 5 раз — 5.0x).",
+    "settings": {
+        "speed_mode": {
+            "name": "Режим скорости",
+            "description": "Выберите режим стрелок скорости: две оранжевые влево (0.5x) или пять фиолетовых вправо (5.0x).",
+            "type": "string",
+            "default": "none",
+            "one-of": [
+                "none",
+                "slow_2x_orange_left",
+                "fast_5x_purple_right"
+            ]
+        },
+        "custom_multiplier": {
+            "name": "Свой множитель скорости",
+            "description": "Используется, когда выбран режим none (например, 0.5 для 2x медленнее или 5.0 для 5x быстрее).",
+            "type": "float",
+            "default": 1.0,
+            "min": 0.1,
+            "max": 10.0
+        }
+    }
+}
